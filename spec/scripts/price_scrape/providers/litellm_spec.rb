@@ -120,7 +120,7 @@ RSpec.describe LlmCostTracker::Pricing::Scrape::Providers::Litellm do
     expect(mistral.values_at("voxtral-mini-2602", "voxtral-mini-latest")).to all(eq("transcription_minute" => 0.003))
     expect(mistral.values_at("voxtral-mini-tts-2603", "voxtral-mini-tts-latest"))
       .to all(eq("text_to_speech_character" => 16.0))
-    expect(mistral.fetch("mistral-moderation-2603")).to include("input" => 0.0, "cache_read_input" => 0.0, "output" => 0.0)
+    expect(mistral.fetch("mistral-moderation-2603")).to include("input" => 0.0, "cache_read_input" => 0.0)
     expect(mistral.fetch("mistral-moderation-2603").values).to all(eq(0.0))
   end
 

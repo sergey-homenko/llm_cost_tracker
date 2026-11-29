@@ -30,7 +30,9 @@ module LlmCostTracker
                         /billed at (\d+)% of the standard input token price/].freeze
         SOURCE_URLS = [source_url, MODELS_DEV_URL, PRICING_SOURCE_URL, MODELS_SOURCE_URL, CACHE_SOURCE.first,
                        *TIER_SOURCES.values.map(&:first)].freeze
-        PRICE_COLUMNS = { "Input" => "input", "Cached input" => "cache_read_input", "Output" => "output" }.freeze
+        PRICE_COLUMNS = {
+          "Input" => "input", "Price" => "input", "Cached input" => "cache_read_input", "Output" => "output"
+        }.freeze
         REQUIRED = {
           "chat" => %w[input output], "responses" => %w[input output], "embedding" => %w[input], "ocr" => %w[ocr_page],
           "audio_transcription" => %w[transcription_minute], "audio_speech" => %w[text_to_speech_character],
@@ -184,7 +186,7 @@ module LlmCostTracker
         def listed_prices(doc)
           doc.css(".sr-only").remove
           doc.css("table").each_with_object({}) do |table, listed|
-            fields = table.css("th").map { |header| PRICE_COLUMNS[header.text.strip] }
+            fields = table.css("th").map { |header| PRICE_COLUMNS[header.text.strip.capitalize] }
             table.css("tr").each do |row|
               link = row.at_css("a[href*='/models/']") or next
               listed[link["href"][MODEL_LINK, 1]] = row_prices(row, fields, link["href"])
