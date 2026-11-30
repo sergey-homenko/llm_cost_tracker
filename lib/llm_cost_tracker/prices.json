@@ -7212,9 +7212,9 @@
       "output": 3.6
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cache_read_input": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cache_read_input": 0.07,
+      "input": 0.078,
+      "output": 0.114
     },
     "openrouter/qwen/qwen3.5-9b:batch": {
       "input": 0.17,
