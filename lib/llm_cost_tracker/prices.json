@@ -28,6 +28,7 @@
       "openrouter/anthropic/claude-opus-4.8-fast": "2026-10-05",
       "openrouter/anthropic/claude-opus-5-fast": "2026-10-05",
       "openrouter/anthropic/claude-sonnet-4": "2026-10-17",
+      "openrouter/anthropic/claude-sonnet-4.5:batch": "2026-11-30",
       "openrouter/arcee-ai/coder-large": "2026-10-05",
       "openrouter/arcee-ai/maestro-reasoning": "2026-10-05",
       "openrouter/arcee-ai/spotlight": "2026-10-05",
@@ -70,6 +71,7 @@
       "openrouter/inclusionai/ling-2.6-flash": "2026-10-05",
       "openrouter/inclusionai/ling-3.0-flash-fin": "2026-10-14",
       "openrouter/inclusionai/ling-3.0-flash-sante": "2026-10-14",
+      "openrouter/inclusionai/ling-3.0-tiny": "2026-11-30",
       "openrouter/inclusionai/ring-2.6-1t": "2026-10-05",
       "openrouter/inflection/inflection-3-pi": "2026-10-05",
       "openrouter/inflection/inflection-3-productivity": "2026-10-05",
@@ -100,18 +102,24 @@
       "openrouter/mistralai/mistral-medium-3.1": "2026-11-25",
       "openrouter/mistralai/mistral-medium-3.1:batch": "2026-10-27",
       "openrouter/mistralai/pixtral-large-2411": "2026-10-05",
+      "openrouter/moondream/moondream3-preview": "2026-11-30",
+      "openrouter/moondream/moondream3.1-9b-a2b": "2026-11-30",
       "openrouter/moonshotai/kimi-k2": "2026-11-25",
       "openrouter/moonshotai/kimi-k2-thinking": "2026-11-25",
       "openrouter/moonshotai/kimi-k2.7-code:batch": "2026-10-05",
       "openrouter/nex-agi/deepseek-v3.1-nex-n1": "2026-10-05",
       "openrouter/nex-agi/nex-n2-mini": "2026-10-05",
       "openrouter/nex-agi/nex-n2-pro": "2026-10-05",
+      "openrouter/nex-agi/nex-n2.5-mini": "2026-11-30",
+      "openrouter/nex-agi/nex-n2.5-pro": "2026-11-30",
+      "openrouter/nex-agi/nex-n2.6": "2026-11-30",
       "openrouter/nousresearch/hermes-2-pro-llama-3-8b": "2026-10-05",
       "openrouter/nousresearch/hermes-3-llama-3.1-405b": "2026-11-04",
       "openrouter/nousresearch/hermes-3-llama-3.1-70b": "2026-11-04",
       "openrouter/nousresearch/hermes-4-70b": "2026-10-05",
       "openrouter/nvidia/llama-3.3-nemotron-super-49b-v1.5": "2026-10-05",
       "openrouter/nvidia/nemotron-3-ultra-550b-a55b:batch": "2026-10-05",
+      "openrouter/nvidia/nemotron-3.5-content-safety": "2026-11-30",
       "openrouter/nvidia/nemotron-nano-9b-v2": "2026-10-05",
       "openrouter/openai/gpt-3.5-turbo": "2026-10-25",
       "openrouter/openai/gpt-3.5-turbo-instruct": "2026-10-25",
@@ -186,6 +194,7 @@
       "openrouter/xiaomi/mimo-v2.5": "2026-11-25",
       "openrouter/xiaomi/mimo-v2.5-pro": "2026-11-25",
       "openrouter/z-ai/glm-4-32b": "2026-10-05",
+      "openrouter/z-ai/glm-5.2:batch": "2026-11-30",
       "openrouter/~anthropic/claude-fable-latest": "2026-10-11",
       "openrouter/~anthropic/claude-haiku-latest": "2026-10-11",
       "openrouter/~anthropic/claude-opus-latest": "2026-10-11",
@@ -246,7 +255,7 @@
       "https://docs.x.ai/developers/pricing.md"
     ],
     "unit": "1M tokens",
-    "updated_at": "2026-11-29"
+    "updated_at": "2026-11-30"
   },
   "models": {
     "anthropic/claude-3-5-haiku": {
@@ -5239,9 +5248,9 @@
       "output": 0.33
     },
     "openrouter/deepseek/deepseek-v4-pro": {
-      "cache_read_input": 0.2,
-      "input": 0.89,
-      "output": 1.5069
+      "cache_read_input": 0.21,
+      "input": 0.747074,
+      "output": 1.5063
     },
     "openrouter/deepseek/deepseek-v4-pro-0813": {
       "cache_read_input": 0.0999,
@@ -5641,9 +5650,9 @@
       "output": 0.12
     },
     "openrouter/google/gemma-4-26b-a4b-it": {
-      "cache_read_input": 0.0375,
-      "input": 0.0675,
-      "output": 0.225
+      "cache_read_input": 0.05,
+      "input": 0.09,
+      "output": 0.3
     },
     "openrouter/google/gemma-4-31b-it": {
       "input": 0.2,
@@ -5731,6 +5740,11 @@
       "cache_read_input": 0.015,
       "input": 0.075,
       "output": 0.225
+    },
+    "openrouter/inclusionai/ling-3.2-air": {
+      "cache_read_input": 0.05,
+      "input": 0.5,
+      "output": 1.0
     },
     "openrouter/inclusionai/ling-3.2-flash": {
       "cache_read_input": 0.06,
@@ -6163,9 +6177,9 @@
       "output": 3.41
     },
     "openrouter/moonshotai/kimi-k2.7-code": {
-      "cache_read_input": 0.12,
-      "input": 0.6,
-      "output": 3.0
+      "cache_read_input": 0.15,
+      "input": 0.63,
+      "output": 3.5
     },
     "openrouter/moonshotai/kimi-k2.7-code:batch": {
       "cache_read_input": 0.19,
@@ -6291,8 +6305,8 @@
       "output": 0.2
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
-      "cache_read_input": 0.01,
-      "input": 0.05,
+      "cache_read_input": 0.04,
+      "input": 0.07,
       "output": 0.2
     },
     "openrouter/nvidia/nemotron-3.5-super-vl": {
@@ -7212,9 +7226,9 @@
       "output": 3.6
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cache_read_input": 0.07,
-      "input": 0.078,
-      "output": 0.114
+      "cache_read_input": 0.0765,
+      "input": 0.085,
+      "output": 0.125
     },
     "openrouter/qwen/qwen3.5-9b:batch": {
       "input": 0.17,
@@ -7421,6 +7435,11 @@
       "input": 0.2,
       "output": 1.15
     },
+    "openrouter/stepfun/step-5": {
+      "cache_read_input": 0.1,
+      "input": 1.0,
+      "output": 2.7
+    },
     "openrouter/stepfun/step-5-preview": {
       "cache_read_input": 0.1,
       "input": 1.0,
@@ -7462,9 +7481,9 @@
       "output": 1.2505
     },
     "openrouter/tencent/hy4-flash": {
-      "cache_read_input": 0.0015,
-      "input": 0.035,
-      "output": 0.1405
+      "cache_read_input": 0.003,
+      "input": 0.07,
+      "output": 0.281
     },
     "openrouter/tencent/hy4-preview": {
       "cache_read_input": 0.042,
@@ -7703,9 +7722,9 @@
       "output": 0.9
     },
     "openrouter/z-ai/glm-4.7": {
-      "cache_read_input": 0.11,
-      "input": 0.6,
-      "output": 2.2
+      "cache_read_input": 0.08,
+      "input": 0.4,
+      "output": 1.75
     },
     "openrouter/z-ai/glm-4.7-flash": {
       "input": 0.0605,
@@ -7743,8 +7762,8 @@
     },
     "openrouter/z-ai/glm-5.3-flash": {
       "cache_read_input": 0.03,
-      "input": 0.15,
-      "output": 0.5
+      "input": 0.0356,
+      "output": 0.0815
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
       "cache_read_input": 0.009,
